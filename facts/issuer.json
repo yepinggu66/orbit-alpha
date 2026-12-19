@@ -1,0 +1,227 @@
+[
+  {
+    "period": "FY2021 Q3",
+    "date": "2020-11-18",
+    "revenue_usdm": 4726,
+    "next_usdm": 4800,
+    "tolerance_pct": 2,
+    "release": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2021",
+    "sha256": "ffec226ed8fe704b4e275b08f9413986afc1a695dfbe928c7147fb73e6c4f429"
+  },
+  {
+    "period": "FY2021 Q4",
+    "date": "2021-02-24",
+    "revenue_usdm": 5003,
+    "next_usdm": 5300,
+    "tolerance_pct": 2,
+    "release": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2021",
+    "sha256": "ba41b574508d66e499ba75eea3fc8ff14fe97f055a215913999806c8e98c4882"
+  },
+  {
+    "period": "FY2022 Q1",
+    "date": "2021-05-26",
+    "revenue_usdm": 5661,
+    "next_usdm": 6300,
+    "tolerance_pct": 2,
+    "release": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2022",
+    "sha256": "320dd9123789b058a05a3a841ddb377758dfcf834aa3134aa91c6d0753382eed"
+  },
+  {
+    "period": "FY2022 Q2",
+    "date": "2021-08-18",
+    "revenue_usdm": 6507,
+    "next_usdm": 6800,
+    "tolerance_pct": 2,
+    "release": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2022",
+    "sha256": "ceaad1494a170d3e6872fd5d6696c0fe9069a2605b29469668ed7c8e93dd2a24"
+  },
+  {
+    "period": "FY2022 Q3",
+    "date": "2021-11-17",
+    "revenue_usdm": 7103,
+    "next_usdm": 7400,
+    "tolerance_pct": 2,
+    "release": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2022",
+    "sha256": "41b5b95c9e7965eac3266fc7e279d9c0b8463e92d9a0b5bd8ede194c73527e4d"
+  },
+  {
+    "period": "FY2022 Q4",
+    "date": "2022-02-16",
+    "revenue_usdm": 7643,
+    "next_usdm": 8100,
+    "tolerance_pct": 2,
+    "release": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2022",
+    "sha256": "985e35b1ad18d60a763ffbf5fb312453ec9c836c7b879dd69a28a5d7ea56b225"
+  },
+  {
+    "period": "FY2023 Q1",
+    "date": "2022-05-25",
+    "revenue_usdm": 8288,
+    "next_usdm": 8100,
+    "tolerance_pct": 2,
+    "release": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2023",
+    "sha256": "0f079f5b4d66a79289717160c035dae099d4fd2086698e59617e80ed8b3d8686"
+  },
+  {
+    "period": "FY2023 Q2",
+    "date": "2022-08-24",
+    "revenue_usdm": 6704,
+    "next_usdm": 5900,
+    "tolerance_pct": 2,
+    "release": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2023",
+    "sha256": "3131bab838b25e5596be08187710e77772f5500374a1e36be8f3a66825624418"
+  },
+  {
+    "period": "FY2023 Q3",
+    "date": "2022-11-16",
+    "revenue_usdm": 5931,
+    "next_usdm": 6000,
+    "tolerance_pct": 2,
+    "release": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2023",
+    "sha256": "b2acc81595cebb70f6d5cc11099eeb6a0d3f2ee371346a48e98d62d3029b674c"
+  },
+  {
+    "period": "FY2023 Q4",
+    "date": "2023-02-22",
+    "revenue_usdm": 6051,
+    "next_usdm": 6500,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2023/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2023/default.aspx",
+    "sha256": "c9957d8bd022357d76accb00b4db81636224e383dfd76732ce725744488eb3c4"
+  },
+  {
+    "period": "FY2024 Q1",
+    "date": "2023-05-24",
+    "revenue_usdm": 7192,
+    "next_usdm": 11000,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2023/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2024/default.aspx",
+    "sha256": "88a9281ebed3cd741d4efbc8f186df907ac31840244c621ecfe06048c70e524b"
+  },
+  {
+    "period": "FY2024 Q2",
+    "date": "2023-08-23",
+    "revenue_usdm": 13507,
+    "next_usdm": 16000,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2023/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2024/default.aspx",
+    "sha256": "85f79a449896b43b8bf8b040a0cab9c9479538adfd88d97f651d1186ddf495d3"
+  },
+  {
+    "period": "FY2024 Q3",
+    "date": "2023-11-21",
+    "revenue_usdm": 18120,
+    "next_usdm": 20000,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2023/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2024/default.aspx",
+    "sha256": "13ea57be89402196d2e8a9880a0e258e43b6c94ec690ab787503987c8c6b6d6e"
+  },
+  {
+    "period": "FY2024 Q4",
+    "date": "2024-02-21",
+    "revenue_usdm": 22103,
+    "next_usdm": 24000,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2024/default.aspx",
+    "sha256": "1dbccdb8725133d946a6f6c3efea9d59006c2d9790cd83165a93124f20856b74"
+  },
+  {
+    "period": "FY2025 Q1",
+    "date": "2024-05-22",
+    "revenue_usdm": 26044,
+    "next_usdm": 28000,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2025/default.aspx",
+    "sha256": "679323728f35d481e5b4e1cd9ee9184b3d627d1e8b8e0c88b7607e77b5a605f4"
+  },
+  {
+    "period": "FY2025 Q2",
+    "date": "2024-08-28",
+    "revenue_usdm": 30040,
+    "next_usdm": 32500,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2025/default.aspx",
+    "sha256": "516555c77d8a8f163d972d78cfe6ee20111608dec46644f706213388f971a077"
+  },
+  {
+    "period": "FY2025 Q3",
+    "date": "2024-11-20",
+    "revenue_usdm": 35082,
+    "next_usdm": 37500,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2025/default.aspx",
+    "sha256": "76df2bfc6016cd089eb266949b9ed559e3d3a59352d102967eca45b0ce2efa7f"
+  },
+  {
+    "period": "FY2025 Q4",
+    "date": "2025-02-26",
+    "revenue_usdm": 39331,
+    "next_usdm": 43000,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2025/default.aspx",
+    "sha256": "2ef2bba14e3d3076bb42aad5d3afab9d31903f4a6a675b932fcffdc704ad6299"
+  },
+  {
+    "period": "FY2026 Q1",
+    "date": "2025-05-28",
+    "revenue_usdm": 44062,
+    "next_usdm": 45000,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2026/default.aspx",
+    "sha256": "23c05eed9121a683c92803b86ae79a56b520a4ae06358a557719e75fa055c42f"
+  },
+  {
+    "period": "FY2026 Q2",
+    "date": "2025-08-27",
+    "revenue_usdm": 46743,
+    "next_usdm": 54000,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2026/default.aspx",
+    "sha256": "64b05c6fd8ec9d09493aeceb2f7a57c73c1d26372644ec1c75a87e0fafef6d00"
+  },
+  {
+    "period": "FY2026 Q3",
+    "date": "2025-11-19",
+    "revenue_usdm": 57006,
+    "next_usdm": 65000,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2026/default.aspx",
+    "sha256": "6018c861931643583ecba4badc0d174de63944ed675b6430da73ffdac2a55648"
+  },
+  {
+    "period": "FY2026 Q4",
+    "date": "2026-02-25",
+    "revenue_usdm": 68127,
+    "next_usdm": 78000,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026/default.aspx",
+    "sha256": "0af04f72366a50cc7e7c401da5f0449d03959768c1bad8c792dff30c4ec140d8"
+  },
+  {
+    "period": "FY2027 Q1",
+    "date": "2026-05-20",
+    "revenue_usdm": 81615,
+    "next_usdm": 91000,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2027/default.aspx",
+    "sha256": "f1edba8bcb66d867cd99e675f418292e170852c3e9a21d544b914ac4205de877"
+  },
+  {
+    "period": "FY2027 Q2",
+    "date": "2026-08-26",
+    "revenue_usdm": 96221,
+    "next_usdm": 108000,
+    "tolerance_pct": 2,
+    "release": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx",
+    "sha256": "5071bc18fc441b01bb10b11cbebacec677eacbb53f38b2a343433d3d5361f362"
+  },
+  {
+    "period": "FY2027 Q3",
+    "date": "2026-11-17",
+    "revenue_usdm": 115844,
+    "next_usdm": 130000,
+    "tolerance_pct": 3,
+    "release": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+    "sha256": "0f1df88f75b940332cc879403d891413bd1c025fdd2327f3df365e24b52bae7f"
+  }
+]

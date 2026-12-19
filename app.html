@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="__LANG__"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbit Alpha · 星轨研究</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#eaf1fa;background:radial-gradient(ellipse at 50% -150px,#142f40,transparent 55%),#08111b;font:15px/1.5 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:auto;padding:18px 22px 40px}header,.line,nav,.t{display:flex;align-items:center;justify-content:space-between;gap:10px}header{height:57px;border-bottom:1px solid #283a4b}b{font-weight:660}i{font-style:normal;color:#60efcb}header b{font-size:20px;letter-spacing:.4px}small,.label{color:#a4b8cd;font-size:13px}a{color:#68e7ce;text-decoration:none}a:hover{text-decoration:underline}button,select{background:#112232;color:#eff7ff;cursor:pointer;border:1px solid #33495f;border-radius:7px;padding:8px 12px;font:inherit;font-size:13px}button:hover,select:hover,.active{color:#70f7d1;background:#103c39;border-color:#218079}.layout{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+article{background:#0e1b29;border:1px solid #273949;border-radius:15px;padding:22px;margin-top:14px}h1{font-size:clamp(23px,3vw,35px);line-height:1.28;letter-spacing:-.6px;margin:12px 0 7px}h2{font-size:18px;line-height:1.3;margin:2px 0}h3{margin:0;font-size:16px}p{margin:6px 0 14px;color:#afc0cf}
+.label{font:600 12px/1.5 Consolas,monospace;color:#71e9d5;letter-spacing:1.1px}#intro{margin:25px 0 6px}#nums{display:flex;align-items:center;gap:12px;justify-content:space-between;margin-top:20px}
+#nums b{display:block;font-size:clamp(18px,2.2vw,27px)}.amount{font:700 46px/1.1 Consolas,monospace;letter-spacing:-2px}.green{color:#67edc2}.red{color:#ff8d90}.gray{color:#9fb4cb}.gold{color:#f2c584}#tag{margin:17px 0;background:#11293a;padding:12px 15px;border-radius:9px}#tag .t{flex-wrap:wrap}
+.plot{display:flex;gap:3px;height:116px;align-items:flex-end;position:relative;margin:12px 0 2px;background:repeating-linear-gradient(0deg,#243747 0px,#243747 1px,transparent 1px,transparent 29px)}
+.plot button{position:relative;flex:1;height:100%;border:none;background:none;padding:0;border-radius:3px;min-width:1px}.plot button:hover,.plot button.active{background:#7adad824}.plot u{width:72%;left:14%;position:absolute;border-radius:2px}.refs{display:flex;justify-content:space-between;font-size:13px;gap:9px;flex-wrap:wrap;margin-top:18px}
+#tabs{display:flex;gap:4px;flex-wrap:wrap;margin:15px 0}#tabs button{flex:1;padding:7px;white-space:nowrap}#values .line{padding:9px 0;border-top:1px solid #253747}#values strong{font:600 21px Consolas,monospace}#values .line span{flex:1;max-width:28%;display:flex;justify-content:flex-end}#values u{height:6px;border-radius:3px}.note{margin:16px 0 0;background:#162536;padding:13px;border-left:3px solid #ebb973;font-size:14px;color:#dfebfa}.mail{margin-top:20px;display:block;font-size:15px;font-weight:600}footer{color:#94aac2;font-size:13px;margin-top:18px}#summary{padding:18px 0 6px}#summary .note{margin:7px 0 12px}#copy{margin-top:12px}#status{margin-left:12px;color:#68e7ce}
+@media(max-width:790px){main{max-width:610px;padding:8px 14px 28px}.layout{display:block}article{padding:16px}#nums b{font-size:20px}header b{font-size:17px}nav{gap:5px}nav button{padding:6px 9px}.amount{font-size:38px}#intro{margin-top:19px}small{font-size:12px}#tabs button{font-size:12px}#nums{margin-top:14px}#intro p{font-size:14px}#tabs{margin:12px 0}h2{font-size:17px}.line{gap:6px}}
+</style>
+<main>
+<header><b><i>◉</i> ORBIT <i>ALPHA</i></b><nav><button id="lang"></button><button id="save">↓ JSON</button></nav></header>
+<div id="intro"></div>
+<div class="layout">
+<article id="us"><div class="line"><div><span class="label">01 / NVIDIA</span><h2 id="qh"></h2></div><select aria-label="NVIDIA quarter" id="quarter"></select></div>
+<div id="nums"></div><div id="tag"></div><div class="line"><small id="plotname"></small><small>24 Q</small></div><div class="plot" id="chart"></div><div class="line"><small>FY21 Q4</small><small>FY27 Q3</small></div><div class="refs" id="uslinks"></div></article>
+<article id="cn"><span class="label">02 / CHINA FILINGS</span><h2 id="ch"></h2><div id="tabs"></div><div id="profile"></div><div id="values"></div><div class="refs" id="links"></div><div class="note" id="limit"></div></article>
+</div><div id="summary"></div><footer id="footer"></footer></main>
+<script>
+const d=/*DATA*/, $=id=>document.getElementById(id)
+let zh='__LANG__'==='zh',j=d.rows.length-1,k=0;
+const tr=(a,b)=>zh?a:b,link=(url,t)=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${t} ↗</a>`;
+const num=(v,n=2)=>(v>0?'+':'')+v.toFixed(n)+'%',cls=v=>v>=0?'green':'red',bn=v=>zh?(v/100).toFixed(2):(v/1000).toFixed(3),cnames=['液冷产品','电网设备及数据中心需求','数据中心电源','输变电设备与变压器'];
+function evidence(){
+ let q=d.rows[j],c=d.companies[k];
+ return {issuer:q,company:{...c,business:c.business?.date<q.date?c.business:null,results:c.results?.date<q.date?c.results:null},note:'Customer orders unverified. Earlier filings cannot establish a later effect.'}
+}
+function paint(){
+ document.documentElement.lang=zh?'zh':'en';let {issuer:q,company:c}=evidence(),r=c.results,b=c.business;
+ $('lang').textContent=tr('English','中文');
+ $('intro').innerHTML=`<div class="label">EVIDENCE DESK　 /　 ${q.date}</div><h1>${tr('英伟达的业绩，能说明供应链赚到了钱吗？','Did the growth reach power and cooling companies?')}</h1><p>${tr('先核对上季度公司指引，再看中国企业当时已披露的财报。','Check NVIDIA’s original outlook against reported revenue, then examine earlier Chinese filings.')}</p>`;
+ $('qh').textContent=tr('营收与上季指引','Revenue vs. prior outlook');
+ $('quarter').innerHTML=d.rows.map((e,i)=>`<option value="${i}" ${i===j?'selected':''}>${e.period}</option>`).reverse().join('');
+ $('nums').innerHTML=[[tr('上季指引中点','Prior midpoint'),q.mid],[tr('当季营收','Reported'),q.actual],[tr('差额','Gap'),q.gap]].map(([s,v],i)=>`<div><small>${s}</small><b>${i===2&&v>0?'+':''}${bn(v)}</b></div>`).join('');
+ $('tag').innerHTML=`<div class="t"><span class="amount ${cls(q.gap)}">${num(q.gap_pct)}</span><small>${tr('单位为亿美元','USD billions')}<br>${tr('相对指引中点','vs. guidance midpoint')}</small></div><small>${tr('公司指引区间','Prior range')}　${bn(q.low)} – ${bn(q.high)}</small>`;
+ $('plotname').textContent=tr('公司营收指引偏差 · 点击柱形查看','Gap to guidance · select a bar');
+ $('chart').innerHTML=d.rows.map((v,i)=>`<button data-i="${i}" class="${i===j?'active':''}" aria-label="${v.period}" title="${v.period}  ${num(v.gap_pct)}"><u style="height:${Math.max(1,Math.abs(v.gap_pct)*2.45)}%;${v.gap>0?'bottom:37%':'top:63%'};background:${v.gap>0?'#61e6bf':'#fc8999'}"></u></button>`).join('');
+ $('uslinks').innerHTML=link(q.prior_source,tr('上季指引','Outlook')+' '+q.guide_date)+link(q.source,tr('本季实绩','Actual')+' '+q.date)+(q.preliminary?link(q.preliminary,tr('注意 · 存在预告','Caution · preliminary release')):'');
+ $('ch').textContent=tr('截至当时的中国财报','What the filings establish');
+ $('tabs').innerHTML=d.companies.map((o,i)=>`<button class="${k===i?'active':''}" data-k="${i}">${zh?o.title:o.name}</button>`).join('');
+ $('profile').innerHTML=`<h3>${zh?c.title:c.name}　<small>${c.code}</small></h3><p>${b?(zh?cnames[k]:b.scope):tr('存档年报当时尚未公开','Annual filing unavailable as of this date')}</p>`;
+ $('values').innerHTML=r?`<p><small>${tr('2026 年前三季度 · 合并口径同比','Jan–Sep 2026 · consolidated YoY')}</small></p>`+[[tr('营业收入','Revenue'),r.revenue_yoy],[tr('归母净利润','Parent net income'),r.parent_profit_yoy],[tr('经营现金流净额','Operating cash flow'),r.ocf_yoy]].map(([t,v])=>`<div class="line">${t}<span><u style="width:${Math.min(100,Math.abs(v)/2.6)}%;background:${v>0?'#61e6bf':'#fc8999'}"></u></span><strong class="${cls(v)}">${num(v)}</strong></div>`).join(''):`<div class="note">${tr('2026 年三季报当时尚未披露，数据隐藏。','The Q3 2026 report was still unpublished. Its figures are withheld.')}</div>`;
+ $('links').innerHTML=(b?link(b.url+'#page='+b.page,tr('业务证据','Annual report')+' · p'+b.page):'')+(r?link(r.source+'#page='+r.page,tr('三季报原文','Q3 filing')+' · p'+r.page):'');
+ $('limit').innerHTML=tr('客户订单归属未核实。公司整体数据无法证明订单来自英伟达。','Customer attribution remains unverified. Consolidated results cannot establish orders from NVIDIA.');
+ let txt=tr('截至 ','As of ')+q.date+' · NVIDIA '+q.period+' '+tr('营收相对原指引中点','revenue vs. original midpoint')+' '+num(q.gap_pct)+'. '+(r?tr(c.title+'前三季度营收同比 '+num(r.revenue_yoy)+'，归母净利润同比 '+num(r.parent_profit_yoy)+'。中国财报早于本次美国公告，不能当作后续影响。',c.name+' had already reported nine-month revenue growth of '+num(r.revenue_yoy)+' and a '+num(r.parent_profit_yoy)+' change in attributable earnings. Its figures predate the US release.'):'');
+ $('summary').innerHTML=`<div class="label">03 / ${tr('可核对的简报','RESEARCH NOTE')}</div><div class="note">${txt}</div><button id="copy">${tr('复制简报与来源','Copy note & sources')}</button><small id="status"></small>`;
+ $('copy').onclick=async()=>{let v=txt+'\n'+$('limit').textContent+'\n'+[q.prior_source,q.source,b?.url,r?.source].filter(Boolean).join('\n');try{await navigator.clipboard.writeText(v);$('status').textContent=tr('已复制','Copied')}catch{prompt(tr('复制内容','Copy note'),v)}};
+ $('footer').innerHTML=tr('静态研究样本 · 口径为公司原始指引，未使用分析师一致预期。仅供研究。','Historical snapshot · Original issuer guidance. No consensus feed or investment recommendations.')+'<br>'+link('https://github.com/yepinggu66/orbit-alpha','GitHub')+`<a class="mail" href="mailto:yepinggu@outlook.com?subject=Orbit%20Alpha%20${zh?'Trial':'Pilot'}">${tr('定制简报或会员意向 · 邮件联系','Custom research or membership interest · Contact')}　yepinggu@outlook.com</a>`;
+}
+$('quarter').onchange=e=>{j=+e.target.value;paint()};
+document.addEventListener('click',e=>{let t=e.target.closest('button');if(!t)return;let {i,k:a}=t.dataset;if(i!=null){j=+i;paint()}if(a!=null){k=+a;paint()}});
+$('lang').onclick=()=>{zh=!zh;paint()};
+$('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(evidence(),null,2)],{type:'application/json'}));a.download='orbit-alpha-evidence.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),700)};
+paint();
+</script></html>

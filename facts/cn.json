@@ -1,0 +1,54 @@
+{
+  "002837": {
+    "name": "Envicool",
+    "title": "英维克",
+    "scope": "Liquid cooling products",
+    "business_page": 9,
+    "page": 2,
+    "source": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/bbdbb80c-c05d-44e7-9652-74e70b258a6c.PDF",
+    "date": "2026-10-27",
+    "revenue_yoy": 22.94,
+    "parent_profit_yoy": -7.62,
+    "ocf_yoy": 167.07,
+    "sha256": "8c90c007b835baa3e284e437bb797d7adecb42ec674abdbc025e18d59586b708"
+  },
+  "002028": {
+    "name": "Sieyuan Electric",
+    "title": "思源电气",
+    "scope": "Grid equipment and data center demand",
+    "business_page": 13,
+    "page": 1,
+    "source": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225618525.PDF",
+    "date": "2026-10-24",
+    "revenue_yoy": 28.46,
+    "parent_profit_yoy": 9.66,
+    "ocf_yoy": 127.88,
+    "sha256": "15a3c1361116a59915ccbe215350452d4ab66cdd9a789e7ae082f8df15ed8c0d"
+  },
+  "002922": {
+    "name": "Eaglerise",
+    "title": "伊戈尔",
+    "scope": "Data center power supplies",
+    "business_page": 10,
+    "page": 2,
+    "source": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225633765.PDF",
+    "date": "2026-10-29",
+    "revenue_yoy": 17.56,
+    "parent_profit_yoy": 12.53,
+    "ocf_yoy": -71.7,
+    "sha256": "a9ad6d16df1c23c010a5e8e1aed9c373bd5d0d31384308fb9224509e11519456"
+  },
+  "600089": {
+    "name": "TBEA",
+    "title": "特变电工",
+    "scope": "Transmission equipment and transformers",
+    "business_page": 12,
+    "page": 1,
+    "source": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643203.PDF",
+    "date": "2026-10-30",
+    "revenue_yoy": 17.38,
+    "parent_profit_yoy": -35.41,
+    "ocf_yoy": 21.41,
+    "sha256": "4632fe3696b38a527bc30cf82c20065b3925e53deb0ffd50e4c5104e413fbb1d"
+  }
+}
